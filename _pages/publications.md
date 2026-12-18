@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Peer-reviewed articles, working papers and policy reports, newest first.
 nav: true
 nav_order: 2

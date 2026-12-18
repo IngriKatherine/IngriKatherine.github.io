@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Machine learning, econometrics and data engineering projects, with code on GitHub.
 nav: true
