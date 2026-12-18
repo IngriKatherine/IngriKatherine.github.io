@@ -6,7 +6,7 @@ subtitle: Economist and Research Analyst at the <a href='https://www.imf.org/'>I
 
 profile:
   align: right
-  image:
+  image: prof_pic.jpg
   image_circular: false
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
