@@ -2,7 +2,7 @@
 layout: page
 title: NFL Big Data Bowl 2027
 description: Kaggle competition entry, in progress
-img: assets/img/projects/field.svg
+img: assets/img/projects/card-dusk.jpg
 importance: 3
 category: machine learning
 ---

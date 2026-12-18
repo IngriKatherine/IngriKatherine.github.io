@@ -2,7 +2,7 @@
 layout: page
 title: Multi-label leaf disease classification
 description: ConvNeXt and EVA-02 ensemble, micro-F1 0.929 on the hidden leaderboard
-img: assets/img/projects/leaves.svg
+img: assets/img/projects/card-tree.jpg
 importance: 2
 category: machine learning
 github: https://github.com/IngriKatherine/DL_Convolution
