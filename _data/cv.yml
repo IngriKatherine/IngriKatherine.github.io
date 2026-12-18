@@ -1,0 +1,177 @@
+cv:
+  name: Ingri Katherine Quevedo Rocha
+  label: Economist and Research Analyst
+  email: katherinquevedo@gmail.com
+  location: Washington, D.C.
+  image: ""
+  summary: Economist and Research Analyst at the International Monetary Fund with strong foundations in machine learning, statistical modeling and large-scale data analysis. Experienced in building automated data pipelines, applying supervised and unsupervised ML models, and working with real-world datasets across economics, finance and policy.
+
+  social_networks:
+    - network: GitHub
+      username: IngriKatherine
+    - network: LinkedIn
+      username: ingri-katherine-quevedo-rocha-387661145
+
+  sections:
+    Education:
+      - institution: George Washington University
+        location: Washington, D.C., United States
+        area: Applied Economics
+        studyType: M.S.
+        start_date: 2025-08
+        end_date: 2026-12
+        highlights:
+          - Graduated with Highest Honors (highest cumulative GPA); Dean Award.
+
+      - institution: Pontificia Universidad Javeriana
+        location: Bogotá, Colombia
+        area: Economics
+        studyType: B.A.
+        end_date: 2020-03
+        highlights:
+          - Full scholarship, "Ser Pilo Paga".
+
+    Experience:
+      - company: International Monetary Fund
+        position: Research Analyst, Finance Department (General Resources and SDR Policy Division)
+        location: Washington, D.C.
+        start_date: 2026-06
+        end_date: present
+        highlights:
+          - Support the SDR Currency Weight Review by updating the underlying data, running sensitivity analyses, and producing data visualizations and descriptive analysis.
+          - Develop machine learning models (Logit, Random Forest and other classifiers) to estimate the probability that member countries request a Fund-supported program.
+          - Manage the Capacity to Repay dashboard, maintaining the data and indicators used to monitor members' capacity to repay the Fund.
+          - Perform data manipulation, econometric modeling and country risk assessments supporting policy reviews and the Fund's financial policies.
+
+      - company: The George Washington University
+        position: Graduate Teaching and Research Assistant
+        location: Washington, D.C.
+        start_date: 2025-09
+        end_date: 2026-05
+        highlights:
+          - Supported Professor James Foster in an undergraduate Development Economics course.
+          - Assisted faculty research through data collection, cleaning and analysis.
+
+      - company: Inter-American Development Bank
+        position: Latin Macro Watch Project Developer, Research Department
+        location: Washington, D.C.
+        start_date: 2024-09
+        end_date: 2025-07
+        highlights:
+          - Managed the [Latin Macro Watch](https://lmwfislac.com/) project across 26 member countries, coordinating databases, website and team workflows, and expanded the IDB's Numbers for Development portal.
+          - Built automated Python pipelines (APIs and web scraping) to ingest, clean and validate cross-country macroeconomic data, with anomaly detection workflows that reduced manual errors.
+          - Conducted econometric and statistical analyses supporting policy-relevant research.
+
+      - company: Inter-American Development Bank
+        position: Research Fellow, Research Department
+        location: Washington, D.C.
+        start_date: 2022-06
+        end_date: 2024-08
+        highlights:
+          - Coauthored the working paper "International versus Domestic Shocks and Pass-Through to Country Prices: A Heterogeneous VAR Approach" with Vanessa Alviarez, Andrew Powell and Peter Pedroni.
+          - Compiled and managed more than 20 large-scale databases through automated Python API pipelines, with analysis in Stata, SAS and R.
+          - Supported senior researchers with econometric estimations, literature reviews, papers, policy reports, blogs and presentations.
+
+      - company: Pontificia Universidad Javeriana, Quanta Cuidado y Género
+        position: Quantitative Research Assistant
+        location: Remote
+        start_date: 2021-05
+        end_date: 2022-05
+        highlights:
+          - Analyzed the care sector and gender disparities in the labor market using four household surveys and the Colombian Census in Stata.
+          - Contributed to policy briefs on the care sector in Colombia.
+
+      - company: UN Women Colombia (consultancy)
+        position: Research Assistant
+        location: Remote
+        start_date: 2021-12
+        end_date: 2022-05
+        highlights:
+          - Built an empowerment index for immigrant women in Colombia using Principal Component Analysis on the National Labor Survey.
+
+      - company: UNFPA (consultancy)
+        position: Research Assistant
+        location: Remote
+        start_date: 2021-02
+        end_date: 2021-05
+        highlights:
+          - Analyzed the impact of COVID-19 on maternal mortality, gender-based violence, sexual rights and fertility in Colombia.
+
+      - company: Freelance
+        position: Research Assistant
+        location: Remote
+        start_date: 2020-10
+        end_date: 2021-01
+        highlights:
+          - Processed COVID-19 case and mobility data for "Unequal Response to Mobility Restrictions - Evidence from COVID-19 Lockdown in the City of Bogotá" (UNDP COVID-19 Policy Documents Series).
+
+      - company: Pontificia Universidad Javeriana, Economics Department
+        position: Junior Researcher
+        location: Bogotá, Colombia
+        start_date: 2020-02
+        end_date: 2020-09
+        highlights:
+          - Applied natural language processing to estimate skill mismatches across occupations, and Random Forests to estimate automation risk.
+          - Designed a workshop for the National Service Labor Bureau on text analysis and neural networks for job matching.
+
+      - company: Banco de la República de Colombia
+        position: Intern, Gerencia Técnica
+        location: Bogotá, Colombia
+        start_date: 2019-01
+        end_date: 2019-12
+        highlights:
+          - Modeled credit constraints of low- and middle-income consumers from credit card transaction data, leading to a peer-reviewed paper.
+          - Built a historical manufacturing dataset (1950–2014) to analyze employment dynamics and labor share.
+
+    Publications:
+      - title: "International versus Domestic Shocks and Pass-Through to Country Prices: A Heterogeneous VAR Approach"
+        authors:
+          - Vanessa Alviarez
+          - Peter Pedroni
+          - Andrew Powell
+          - Ingri K. Quevedo
+        publisher: IDB Working Paper, Inter-American Development Bank
+        releaseDate: 2025
+        url: http://dx.doi.org/10.18235/0013406
+
+      - title: "Credit constraints in Colombia: evidence from the use of credit cards among low- and middle-income individuals"
+        authors:
+          - Luis E. Arango
+          - Ingri K. Quevedo
+        publisher: International Journal of Emerging Markets, 19(10), 2991–3010
+        releaseDate: 2024
+        url: https://doi.org/10.1108/IJOEM-08-2021-1241
+
+    Skills:
+      - name: Programming and tools
+        icon: fa-solid fa-code
+        keywords: "Python, R, SQL, Stata, SAS, Power BI, Excel, QGIS, LaTeX"
+      - name: Machine learning
+        icon: fa-solid fa-brain
+        keywords: "Linear and logistic regression, decision trees, random forests, CNNs, transformers, model evaluation"
+      - name: Econometrics and time series
+        icon: fa-solid fa-chart-line
+        keywords: "VAR, panel data models, production function estimation, forecasting"
+      - name: Data engineering
+        icon: fa-solid fa-database
+        keywords: "API and scraping pipelines, data cleaning, feature engineering, validation"
+
+    Languages:
+      - name: Spanish
+        summary: "Native"
+      - name: English
+        summary: "Fluent (TOEFL 107/120)"
+
+    Certificates:
+      - name: "Microsoft Certified: Azure AI Fundamentals (AI-900)"
+        date: 2025
+        issuer: Microsoft
+        icon: fa-solid fa-certificate
+      - name: Introduction to Generative AI
+        date: 2024
+        issuer: Google Cloud
+        icon: fa-solid fa-certificate
+      - name: Data Science Methodology
+        date: 2024
+        issuer: IBM (Coursera)
+        icon: fa-solid fa-certificate
