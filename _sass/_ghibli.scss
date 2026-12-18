@@ -1,0 +1,260 @@
+/*******************************************************************************
+ * Countryside theme: sky, meadow and sunset palette with a hand-drawn
+ * landscape, drifting clouds and rounded type. Loaded last from main.scss.
+ ******************************************************************************/
+
+$sky: #cfe6f3;
+$cream: #fbf6e9;
+$paper: #fffdf6;
+$meadow: #5e8c4f;
+$forest: #2f4a3a;
+$sunset: #d9804b;
+$bark: #6b4a33;
+$night: #17233a;
+$night-card: #213352;
+$firefly: #f2d67a;
+
+$heading-font: "Kaisei Decol", "Zen Maru Gothic", Georgia, serif;
+$body-font: "Zen Maru Gothic", "Helvetica Neue", Arial, sans-serif;
+
+:root {
+  --global-bg-color: #{$cream};
+  --global-card-bg-color: #{$paper};
+  --global-text-color: #{$forest};
+  --global-text-color-light: #6f7f72;
+  --global-theme-color: #{$meadow};
+  --global-hover-color: #{$sunset};
+  --global-hover-text-color: #{$paper};
+  --global-footer-bg-color: #{$forest};
+  --global-footer-text-color: #e8efe0;
+  --global-footer-link-color: #{$firefly};
+  --global-divider-color: rgba(47, 74, 58, 0.15);
+  --global-highlight-color: #{$sunset};
+  --global-code-bg-color: rgba(94, 140, 79, 0.08);
+  --ghibli-sky: #{$sky};
+  --ghibli-card-border: #e9dfc6;
+  --ghibli-shadow: 0 6px 18px rgba(79, 99, 70, 0.12);
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #{$night};
+  --global-card-bg-color: #{$night-card};
+  --global-text-color: #ecf0e4;
+  --global-text-color-light: #b7c2c8;
+  --global-theme-color: #{$firefly};
+  --global-hover-color: #f6b26b;
+  --global-hover-text-color: #{$night};
+  --global-footer-bg-color: #0f1828;
+  --global-footer-text-color: #cdd6dc;
+  --global-footer-link-color: #{$firefly};
+  --global-divider-color: rgba(236, 240, 228, 0.15);
+  --global-highlight-color: #f6b26b;
+  --ghibli-sky: #24365a;
+  --ghibli-card-border: #2f4670;
+  --ghibli-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Type ----------------------------------------------------------------------*/
+html body {
+  font-family: $body-font;
+  letter-spacing: 0.01em;
+  background:
+    url("../img/ghibli/cloud.svg") no-repeat 8% 70px / 200px auto,
+    url("../img/ghibli/cloud.svg") no-repeat 88% 120px / 150px auto,
+    linear-gradient(180deg, var(--ghibli-sky) 0, var(--global-bg-color) 520px) no-repeat,
+    var(--global-bg-color);
+  background-attachment: scroll;
+}
+
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(1.5px 1.5px at 12% 90px, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 30% 160px, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 55% 70px, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 72% 140px, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 86% 100px, #{$firefly} 50%, transparent 51%),
+    radial-gradient(1px 1px at 94% 200px, #fff 50%, transparent 51%),
+    linear-gradient(180deg, var(--ghibli-sky) 0, var(--global-bg-color) 520px) no-repeat,
+    var(--global-bg-color);
+}
+
+html body h1,
+html body h2,
+html body h3,
+html body h4,
+html body .post-title,
+html body .card-title,
+html body .navbar-brand {
+  font-family: $heading-font;
+  color: var(--global-text-color);
+}
+
+html body .post-title {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+html body .post-description {
+  color: var(--global-text-color-light);
+  font-style: italic;
+}
+
+html body a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Landscape strip under the navbar ------------------------------------------*/
+body > header::after {
+  content: "";
+  display: block;
+  height: 150px;
+  margin-top: 56px;
+  background: url("../img/ghibli/hills.svg") no-repeat center bottom / cover;
+  pointer-events: none;
+}
+
+html[data-theme="dark"] body > header::after {
+  filter: brightness(0.45) saturate(0.7) hue-rotate(15deg);
+}
+
+main.container,
+.container.mt-5 {
+  margin-top: 0 !important;
+}
+
+/* Navbar -------------------------------------------------------------------*/
+#navbar {
+  background-color: rgba(251, 246, 233, 0.82) !important;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+html[data-theme="dark"] #navbar {
+  background-color: rgba(23, 35, 58, 0.85) !important;
+}
+
+#navbar .nav-link {
+  font-family: $heading-font;
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem !important;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+#navbar .nav-item.active > .nav-link,
+#navbar .nav-link:hover {
+  background-color: rgba(94, 140, 79, 0.14);
+}
+
+/* Cards --------------------------------------------------------------------*/
+html body .card {
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--ghibli-card-border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--ghibli-shadow);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+html body .card.hoverable:hover {
+  transform: translateY(-4px) rotate(-0.3deg);
+  box-shadow: 0 12px 26px rgba(79, 99, 70, 0.2);
+}
+
+html body .card-img-top {
+  border-bottom: 1px solid var(--ghibli-card-border);
+}
+
+.projects .category {
+  font-family: $heading-font;
+  color: var(--global-theme-color) !important;
+  opacity: 0.85;
+}
+
+/* Profile photo ------------------------------------------------------------*/
+.profile img {
+  border-radius: 24px;
+  border: 6px solid var(--global-card-bg-color);
+  box-shadow: var(--ghibli-shadow);
+}
+
+/* Publications -------------------------------------------------------------*/
+.publications .abbr .badge,
+.publications abbr.badge {
+  border-radius: 999px;
+  background-color: var(--global-theme-color) !important;
+  color: var(--global-card-bg-color) !important;
+}
+
+.publications ol.bibliography li {
+  border-left: 3px solid var(--ghibli-card-border);
+  padding-left: 0.75rem;
+}
+
+.publications .links a.btn {
+  border-radius: 999px;
+  border-color: var(--global-theme-color);
+  color: var(--global-theme-color);
+}
+
+.publications .links a.btn:hover {
+  background-color: var(--global-hover-color);
+  border-color: var(--global-hover-color);
+  color: var(--global-hover-text-color);
+}
+
+/* Figures and tables -------------------------------------------------------*/
+.post figure img,
+.post .img-fluid.rounded {
+  border-radius: 14px !important;
+}
+
+.post table {
+  background: var(--global-card-bg-color);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Footer with a grass edge -------------------------------------------------*/
+footer.fixed-bottom,
+footer.sticky-bottom {
+  position: relative;
+}
+
+footer.fixed-bottom::before,
+footer.sticky-bottom::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -14px;
+  height: 15px;
+  background: url("../img/ghibli/grass.svg") repeat-x left bottom / 200px 15px;
+}
+
+html[data-theme="dark"] footer.fixed-bottom::before {
+  filter: brightness(0.35);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html body .card {
+    will-change: transform;
+  }
+}
+
+/* Project card images: same height, softly framed ---------------------------*/
+html body .projects .card-img-top {
+  height: 190px;
+  width: 100%;
+  object-fit: cover;
+  background-color: #ffffff;
+}
+
+html body .projects .card-img-top[src*=".png"] {
+  object-fit: contain;
+  padding: 6px;
+}
