@@ -2,7 +2,7 @@
 layout: page
 title: Female leadership and wage-productivity gaps
 description: Master's paper on labor market power in Colombian manufacturing, 2000-2019
-img: assets/img/projects/ecmic.png
+img: assets/img/projects/ecmic_femownshare.png
 importance: 1
 category: econometrics
 github: https://github.com/IngriKatherine/01_ECMIC_paper
@@ -18,6 +18,12 @@ Using firm-level panel data from the Colombian Annual Manufacturing Survey (EAM)
 
 <div class="caption">
     Average female ownership share and the median inverse markdown (dollars employees take home per $100 they contribute), 2001–2019.
+</div>
+
+{% include figure.liquid path="assets/img/projects/ecmic_femownshare.png" title="Mean markdown by industry and share of female ownership" class="img-fluid rounded z-depth-1" %}
+
+<div class="caption">
+    Industry-year mean labor markdown against the share of female ownership, 2013–2021, with a fitted line and confidence band.
 </div>
 
 **Tools:** R, Stata, LaTeX. All data are public.

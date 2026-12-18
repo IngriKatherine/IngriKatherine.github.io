@@ -2,7 +2,7 @@
 layout: page
 title: Corn prices in Colombia
 description: A VAR of corn inflation with weather, social unrest and U.S. corn exports
-img: assets/img/projects/corn_inf.png
+img: assets/img/projects/corn_irf.png
 importance: 2
 category: econometrics
 github: https://github.com/IngriKatherine/COL_corn_prices_model
