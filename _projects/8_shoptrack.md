@@ -2,6 +2,7 @@
 layout: page
 title: ShopTrack on CouchDB vs. MySQL
 description: Document vs. relational design for an order management system
+img: assets/img/projects/card-night.jpg
 importance: 1
 category: data engineering
 github: https://github.com/IngriKatherine/Datawarehousing_project
